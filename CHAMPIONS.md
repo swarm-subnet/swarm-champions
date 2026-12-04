@@ -11,4 +11,4 @@ The reigning champion of every mission. Each mission folder lists the kings it p
 | Interceptor (archived) | 2026-08-21 | 236 | 0.9992 | [560df392](cf_interceptor/uid236/model/) | [submission.zip](https://github.com/swarm-subnet/swarm-champions/releases/tag/cf_interceptor-uid236-560df392) |
 | Interceptor Office (archived) | 2026-10-01 | 17 | 0.9907 | [28ed5dd5](cf_interceptor_office/uid17/model/) | [submission.zip](https://github.com/swarm-subnet/swarm-champions/releases/tag/cf_interceptor_office-uid17-28ed5dd5) |
 | Swarm Test Field (archived) | 2026-11-18 | 164 | 1.0000 | [aecfe49c](cf_test_field/uid164/model/) | [submission.zip](https://github.com/swarm-subnet/swarm-champions/releases/tag/cf_test_field-uid164-aecfe49c) |
-| Swarm Test Field v2 | 2026-12-03 | 44 | 0.0933 | [d6bc898e](cf_test_field_v2/uid44/model/) | [submission.zip](https://github.com/swarm-subnet/swarm-champions/releases/tag/cf_test_field_v2-uid44-d6bc898e) |
+| Swarm Test Field v2 | 2026-12-04 | 212 | 0.1271 | [b8f54ef6](cf_test_field_v2/uid212/model/) | [submission.zip](https://github.com/swarm-subnet/swarm-champions/releases/tag/cf_test_field_v2-uid212-b8f54ef6) |

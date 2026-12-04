@@ -4,4 +4,5 @@ Patrol of a different real field every seed, out of a drone dock: take off, repo
 
 | Crowned | UID | Score | Model | Archive |
 |---|---|---|---|---|
+| 2026-12-04 | 212 | 0.1271 | [b8f54ef6](uid212/model/) | [submission.zip](https://github.com/swarm-subnet/swarm-champions/releases/tag/cf_test_field_v2-uid212-b8f54ef6) |
 | 2026-12-03 | 44 | 0.0933 | [d6bc898e](uid44/model/) | [submission.zip](https://github.com/swarm-subnet/swarm-champions/releases/tag/cf_test_field_v2-uid44-d6bc898e) |
